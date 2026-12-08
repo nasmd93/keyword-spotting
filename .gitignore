@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets and caches
+data/
+.cache/
+*.tar.gz
+*.zip
+*.wav
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Previous notebook versions
+/keyword_spotting.ipynb
+/keyword_spotting_refactored.ipynb
+/keyword_spotting_recovered.ipynb
+
+# OS files
+.DS_Store
+Thumbs.db
+/requirements_local.txt
