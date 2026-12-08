@@ -2,11 +2,9 @@
 
 Разработка и исследование моделей глубокого обучения для распознавания голосовых команд в условиях акустических искажений.
 
-![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11-blue)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.3.1-orange)
-![CUDA](https://img.shields.io/badge/CUDA-12.1-green)
-![Accuracy](https://img.shields.io/badge/Accuracy-93.73%25-success)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+**Python 3.10 / 3.11** | **PyTorch 2.3.1** | **CUDA 12.1**
+
+**Accuracy: 93,73%** | **Статус: проект завершён**
 
 ## Описание проекта
 
